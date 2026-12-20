@@ -132,19 +132,19 @@ export const PORTFOLIO_FILTERS = [
 ]
 
 export const PROJECTS = [
-  // {
-  //   id: 'project-1',
-  //   title: 'eatsome.',
-  //   subtitle: 'Restaurant browsing in React.js (Using Yelp API)',
-  //   categoryLabel: 'coded, designed',
-  //   categories: ['coded', 'designed'],
-  //   image: '/assets/project-1.jpg',
-  //   description:
-  //     'A sleek restaurant discovery web app built with React.js, featuring real-time filtering, clean card layouts, and responsive mobile-first design powered by the Yelp API.',
-  //   tech: ['React', 'JavaScript', 'SASS', 'Yelp API'],
-  //   demoUrl: 'https://example.com',
-  //   repoUrl: 'https://github.com/HenryTea',
-  // },
+  {
+    id: 'project-1',
+    title: 'Diary',
+    subtitle: 'a Diary in React.js (Using Yelp API)',
+    categoryLabel: 'coded, designed',
+    categories: ['coded', 'designed'],
+    image: '/assets/project-1.jpg',
+    description:
+      'A Diary web app built with React.js, featuring real-time filtering, clean card layouts, and responsive mobile-first design powered by the Yelp API.',
+    tech: ['React', 'JavaScript', 'Yelp API'],
+    demoUrl: 'https://diary-tau-two.vercel.app/',
+    repoUrl: 'https://github.com/HenryTea/Diary',
+  },
   // {
   //   id: 'project-2',
   //   title: 'Nova Studio',
