@@ -38,9 +38,9 @@ export const SOCIAL_LINKS = [
 ]
 
 export const FOOTER_SOCIALS = [
-  { id: 'facebook', label: 'Facebook', href: 'https://facebook.com/', icon: 'facebook' },
+  { id: 'facebook', label: 'Facebook', href: 'https://www.facebook.com/le.hoang.118298', icon: 'facebook' },
   { id: 'linkedin', label: 'LinkedIn', href: 'https://linkedin.com/', icon: 'linkedin' },
-  { id: 'instagram', label: 'Instagram', href: 'https://instagram.com/', icon: 'instagram' },
+  { id: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/h2537983/', icon: 'instagram' },
   { id: 'email', label: 'Email', href: 'mailto:h2537983@gmail.com', icon: 'mail' },
 ]
 
