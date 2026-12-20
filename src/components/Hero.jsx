@@ -30,7 +30,7 @@ export default function Hero() {
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-t from-black via-black/45 to-black/30"
+          className="absolute inset-x-0 bottom-0 h-[70%] bg-gradient-to-t from-black/60 to-transparent"
         />
       </div>
 
