@@ -7,7 +7,7 @@ export const PROFILE = {
   email: 'h2537983@gmail.com',
   portrait: heroPortrait,
   portfolioBanner: '/assets/portfolio-banner.png',
-  copyright: '© 2026 Hoang Le. All Rights Reserved.',
+  copyright: '© 2022 Hoang Le. All Rights Reserved.',
 }
 
 export const NAV_LINKS = [
