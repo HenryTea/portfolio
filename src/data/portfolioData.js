@@ -7,7 +7,7 @@ export const PROFILE = {
   email: 'h2537983@gmail.com',
   portrait: heroPortrait,
   portfolioBanner: '/assets/portfolio-banner.png',
-  copyright: '© 2022 Hoang Le. All Rights Reserved.',
+  copyright: '© 2026 Hoang Le. All Rights Reserved.',
 }
 
 export const NAV_LINKS = [
@@ -48,7 +48,7 @@ export const INTRO_BANNER = {
   watermark: 'HL',
   title: 'WHO I AM',
   description:
-    'I am a front-end developer and UI designer focused on building clean, responsive, and high-performance web experiences. Combining modern React engineering with careful visual craft, I turn ideas and Figma systems into crisp, accessible digital products.',
+    'I’m a final-year Software Engineering student at FPT University Hanoi and a freelance Front-end Developer specializing in React and Figma-to-code workflows. Fluent in English with working proficiency in Japanese and Chinese, I collaborate smoothly across diverse teams to build clean, responsive web applications. Off the clock, I’m a dedicated Formula 1 fan—which probably explains my obsession with precision, telemetry-level detail, and shaving milliseconds off load times.',
   ctaLabel: 'READ MORE',
   ctaHref: '#about',
 }
@@ -138,7 +138,7 @@ export const PROJECTS = [
     subtitle: 'a Diary in React.js (Using Yelp API)',
     categoryLabel: 'coded, designed',
     categories: ['coded', 'designed'],
-    image: '/assets/project-1.jpg',
+    image: '/assets/diary.png',
     description:
       'A Diary web app built with React.js, featuring real-time filtering, clean card layouts, and responsive mobile-first design powered by the Yelp API.',
     tech: ['React', 'JavaScript', 'Yelp API'],
