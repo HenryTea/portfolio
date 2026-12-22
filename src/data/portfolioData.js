@@ -145,19 +145,19 @@ export const PROJECTS = [
     demoUrl: 'https://diary-tau-two.vercel.app/',
     repoUrl: 'https://github.com/HenryTea/Diary',
   },
-  // {
-  //   id: 'project-2',
-  //   title: 'Nova Studio',
-  //   subtitle: 'Minimalist creative agency landing page & CMS',
-  //   categoryLabel: 'coded, designed',
-  //   categories: ['coded', 'designed'],
-  //   image: '/assets/project-2.jpg',
-  //   description:
-  //     'An editorial portfolio and studio showcase with fluid scroll transitions, sharp typographic hierarchy, and modular case study layouts crafted in Figma and React.',
-  //   tech: ['React', 'Tailwind CSS', 'Framer Motion'],
-  //   demoUrl: 'https://example.com',
-  //   repoUrl: 'https://github.com/HenryTea',
-  // },
+  {
+    id: 'project-2',
+    title: 'F1 Dashboard',
+    subtitle: 'As a Formula 1 lover',
+    categoryLabel: 'coded, designed',
+    categories: ['coded', 'designed'],
+    image: '/assets/project-2.jpg',
+    description:
+      'A Formula 1 dashboard web app built with Next.js, featuring real-time race data, responsive design, and interactive components for an immersive fan experience.',
+    tech: ['React', 'Tailwind CSS', 'Framer Motion'],
+    demoUrl: 'https://f1-nine-eta.vercel.app/?season=2026',
+    repoUrl: 'https://github.com/HenryTea/f1',
+  },
   // {
   //   id: 'project-3',
   //   title: 'Mono Commerce',
