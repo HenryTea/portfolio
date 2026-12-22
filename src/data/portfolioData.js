@@ -154,7 +154,7 @@ export const PROJECTS = [
     image: '/assets/f1.png',
     description:
       'A Formula 1 dashboard web app built with Next.js, featuring real-time race data, responsive design, and interactive components for an immersive fan experience.',
-    tech: ['React', 'Tailwind CSS', 'Framer Motion'],
+    tech: ['Next.js', 'Tailwind CSS', 'Framer Motion','TypeScript'],
     demoUrl: 'https://f1-nine-eta.vercel.app/?season=2026',
     repoUrl: 'https://github.com/HenryTea/f1',
   },
