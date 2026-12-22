@@ -151,7 +151,7 @@ export const PROJECTS = [
     subtitle: 'As a Formula 1 lover',
     categoryLabel: 'coded, designed',
     categories: ['coded', 'designed'],
-    image: '/assets/project-2.jpg',
+    image: '/assets/f1.png',
     description:
       'A Formula 1 dashboard web app built with Next.js, featuring real-time race data, responsive design, and interactive components for an immersive fan experience.',
     tech: ['React', 'Tailwind CSS', 'Framer Motion'],
